@@ -96,6 +96,15 @@ results/*.json                原始判分记录
 - **`--prefill 1024`**：实测比 512 慢。
 - **大工作集**：`--budget` 32768/65536 反而掉速（显存里能放的热门专家变少）。
 
+## 启动脚本的两个硬性约定（踩过坑）
+
+1. **`.bat` 正文必须是纯 ASCII**。cmd 按字节偏移逐行读取批处理文件，一旦在文件里出现中文再配合
+   `chcp 65001`，切换代码页后行指针会错位，后面的路径与参数会被切成碎片（表现为
+   `'VMem' is not recognized`、`'.poly1' is not recognized`），python 收到残缺参数后只吐 argparse usage。
+2. **启动前先清残留**。`stop-kvmem.py` 会杀掉上一次的 `strata-poly.exe` 与 `polystrata/server.py`，
+   等端口 18200 释放后再启动。这样连点两次不会撞 "port 18200 is already in use"。
+   脚本同时用 CRLF 行尾（LF 对 `^` 续行同样有风险）。
+
 ## 已知问题
 
 - KVMem 自带控制台（`START-HERE-CN.bat`）在本机 PowerShell 下启动链报「无法对 Null 数组进行索引」
