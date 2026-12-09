@@ -12,6 +12,8 @@ echo  Close this window to stop the service.
 echo ============================================================
 echo.
 
+"%~dp0kvmem-v0.20.poly1\runtime\python\python.exe" -X utf8 "%~dp0..\stop-kvmem.py"
+
 "%~dp0kvmem-v0.20.poly1\runtime\python\python.exe" -X utf8 tools\polystrata\server.py ^
  --source backends\polystrata ^
  --worker workers\polystrata\strata-poly.exe ^
