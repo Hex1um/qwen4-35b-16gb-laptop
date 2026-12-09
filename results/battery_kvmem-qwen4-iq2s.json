@@ -1,0 +1,67 @@
+{
+ "model": "kvmem-qwen4-iq2s",
+ "score": 12,
+ "total": 12,
+ "results": [
+  {
+   "task": "01_math_work",
+   "pass": true,
+   "detail": "**2.4**"
+  },
+  {
+   "task": "02_math_chicken",
+   "pass": true,
+   "detail": "鸡=23,兔=12\n\n**验算**：23+12=35 头；23×2+12×4=4"
+  },
+  {
+   "task": "03_logic_truth",
+   "pass": true,
+   "detail": "**乙**"
+  },
+  {
+   "task": "04_code_even_square",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "task": "05_code_bisect_fix",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "task": "06_instruction_format",
+   "pass": true,
+   "detail": "['hong', 'lv', 'lan']"
+  },
+  {
+   "task": "07_json_strict",
+   "pass": true,
+   "detail": "{\"name\": \"kvmem\", \"size_gib\": 12.47, \"ready\": true}"
+  },
+  {
+   "task": "08_knowledge_geo",
+   "pass": true,
+   "detail": "世界最长的河流通常被认为是**尼罗河**，它最终注入**地中海**。"
+  },
+  {
+   "task": "09_translate",
+   "pass": true,
+   "detail": "The quantized expert weights need to be loaded from disk on demand during infere"
+  },
+  {
+   "task": "10_recall_8k",
+   "pass": true,
+   "detail": "紫竹 4471"
+  },
+  {
+   "task": "11_tool_call",
+   "pass": true,
+   "detail": "[{\"id\": \"call_79badb5450ff4de79e543ed5\", \"type\": \"function\", \"function\": {\"name\""
+  },
+  {
+   "task": "12_math_chain",
+   "pass": true,
+   "detail": "8"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "model": "kvmem-qwen4-iq2s",
+ "score": 7,
+ "total": 8,
+ "results": [
+  {
+   "task": "H1_inclusion",
+   "pass": true,
+   "detail": "266"
+  },
+  {
+   "task": "H2_lis_nlogn",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "task": "H3_lru_cache",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "task": "H4_multineedle_16k",
+   "pass": true,
+   "detail": "黄铜钥匙 3301\n青瓷花瓶 7712\n乌木算盘 9548"
+  },
+  {
+   "task": "H5_scheduling",
+   "pass": true,
+   "detail": "**周一=C, 周二=B, 周三=A, 周四=E, 周五=D**  验证： - A 在周三，不在周一 ✓ - B（周二）紧接在 C（周一）之后 ✓ - D（周五）在 A（周三）之后，且不相邻 ✓ - "
+  },
+  {
+   "task": "H6_regex_phone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "task": "H7_constrained_writing",
+   "pass": true,
+   "detail": "熵衡量系统无序程度的物理量"
+  },
+  {
+   "task": "H8_table_reason",
+   "pass": true,
+   "detail": "华南"
+  }
+ ]
+}
