@@ -1,13 +1,13 @@
 @echo off
 setlocal
-title KVMem - Qwen4-35B-A3B UD-Q4_K_M (quality fallback)
-chcp 65001 >nul
+title KVMem - Qwen4-35B-A3B UD-Q4_K_M
 cd /d "%~dp0kvmem-v0.20.poly1"
 
 echo ============================================================
 echo  KVMem 0.20.poly1  /  Qwen4-35B-A3B UD-Q4_K_M  (32.77 GiB)
-echo  API : http://127.0.0.1:18200/v1   (model: kvmem-qwen4-35b-a3b)
-echo  Slower (RAM-bound, ~5 tok/s) but keeps the original 4-bit weights.
+echo  API   : http://127.0.0.1:18200/v1
+echo  Model : kvmem-qwen4-35b-a3b
+echo  Reference tier: original 4-bit weights, ~5 tok/s (RAM bound).
 echo  Close this window to stop the service.
 echo ============================================================
 echo.

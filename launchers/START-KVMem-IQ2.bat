@@ -1,13 +1,13 @@
 @echo off
 setlocal
-title KVMem - Qwen4-35B-A3B GSQ-RCO IQ2_S (low memory)
-chcp 65001 >nul
+title KVMem - Qwen4-35B-A3B (IQ2_S)
 cd /d "%~dp0kvmem-v0.20.poly1"
 
 echo ============================================================
 echo  KVMem 0.20.poly1  /  Qwen4-35B-A3B GSQ-RCO IQ2_S
-echo  API : http://127.0.0.1:18200/v1   (model: kvmem-qwen4-iq2s)
-echo  主干 12.47 GiB (比 IQ3_XXS 再省 2 GiB)，实测 34-40 tok/s
+echo  API   : http://127.0.0.1:18200/v1
+echo  Model : kvmem-qwen4-iq2s
+echo  Trunk : 12.47 GiB  (measured 34-40 tok/s)
 echo  Close this window to stop the service.
 echo ============================================================
 echo.

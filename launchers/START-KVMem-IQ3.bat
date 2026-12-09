@@ -1,13 +1,13 @@
 @echo off
 setlocal
-title KVMem - Qwen4-35B-A3B GSQ-RCO IQ3_XXS
-chcp 65001 >nul
+title KVMem - Qwen4-35B-A3B IQ3_XXS
 cd /d "%~dp0kvmem-v0.20.poly1"
 
 echo ============================================================
 echo  KVMem 0.20.poly1  /  Qwen4-35B-A3B GSQ-RCO IQ3_XXS
-echo  API : http://127.0.0.1:18200/v1   (model: kvmem-qwen4-iq3xxs)
-echo  Budget 24K / Prefill 512 / Host 2G / MTP 2 / q8_0 KV
+echo  API   : http://127.0.0.1:18200/v1
+echo  Model : kvmem-qwen4-iq3xxs
+echo  Trunk : 14.47 GiB  (higher fidelity, ~28-35 tok/s)
 echo  Close this window to stop the service.
 echo ============================================================
 echo.
