@@ -14,6 +14,11 @@ echo.
 
 "%~dp0kvmem-v0.20.poly1\runtime\python\python.exe" -X utf8 "%~dp0..\stop-kvmem.py"
 
+start "" /b "%~dp0kvmem-v0.20.poly1\runtime\python\python.exe" -X utf8 "%~dp0..\ui\uiserver.py"
+timeout /t 1 >nul
+start "" http://127.0.0.1:18201/
+
+
 "%~dp0kvmem-v0.20.poly1\runtime\python\python.exe" -X utf8 tools\polystrata\server.py ^
  --source backends\polystrata ^
  --worker workers\polystrata\strata-poly.exe ^

@@ -24,6 +24,8 @@ def stop_leftovers():
                 victims.append(p)
             elif name.lower().startswith('python') and 'polystrata' in cmd and 'server.py' in cmd:
                 victims.append(p)
+            elif name.lower().startswith('python') and 'uiserver.py' in cmd:
+                victims.append(p)
         except (psutil.NoSuchProcess, psutil.AccessDenied):
             continue
     for p in victims:
